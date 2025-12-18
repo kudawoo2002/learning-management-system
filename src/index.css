@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "DmSans Regular";
+  font-style: normal;
+  font-weight: normal;
+  src: local("Dm Sans Regular"),
+    url("./fonts/static/DMSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "DmSans Bold";
+  font-style: bold;
+  font-weight: bold;
+  src: local("Dm Sans Bold"),
+    url("./fonts/static/DMSans-Bold.ttf") format("ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DmSans Regular", sans-serif;
+}
